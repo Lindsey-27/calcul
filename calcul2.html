@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title> </title>
+	<link rel="stylesheet" type="text/css" href="calcul2.css">
+</head>
+<body>
+
+	<div class="calculator">
+		<div class="screen" id="screen">
+			<!-- zone affichage des calculs -->
+			<p id="display">0</p>
+		</div>
+		<div class="buttons">
+			<!-- boutons de la calculatrice -->
+			<button onclick="pressKey('7')">7</button>
+			<button onclick="pressKey('8')">8</button>
+			<button onclick="pressKey('9')">9</button>
+			<button onclick="clearScreen()">C</button>
+			<button onclick="pressKey('4')">4</button>
+			<button onclick="pressKey('5')">5</button>
+			<button onclick="pressKey('6')">6</button>
+			<button onclick="pressKey('/')">/</button>
+			<button onclick="pressKey('1')">1</button>
+			<button onclick="pressKey('2')">2</button>
+			<button onclick="pressKey('3')">3</button>
+			<button onclick="pressKey('*')">*</button>
+			<button onclick="pressKey('0')">0</button>
+			<button onclick="pressKey('(')">(</button>
+			<button onclick="pressKey(')')">)</button>
+			<button onclick="pressKey('+')">+</button>
+			
+			<button onclick="pressKey('.')">.</button>
+			<button onclick="calculate()">=</button>
+			<button onclick="pressKey('-')">-</button>
+			
+			
+		</div>
+		<!-- bouton de l'historique des operations-->
+		<button class="toggle-history" onclick="toggleHistory()">(!!)</button>
+		<div class="history" id="history">
+			<!-- historique des operations -->
+			<h3>operations</h3>
+			<ul id="history-list"></ul>
+			<button class="back-to-calculator">(!!)</button>
+		</div>
+	</div>
+	<script src="calcul2.js"></script>
+</body>
+</html>
